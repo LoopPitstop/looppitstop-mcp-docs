@@ -2,6 +2,8 @@
   <img src="./LoopPitstop_GitHub_Logo_500x500.png" alt="LoopPitstop MCP Server" width="180">
 </p>
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/looppitstop/looppitstop-mcp-docs)
+
 # LoopPitstop MCP
 
 Hosted MCP service that helps AI coding agents escape recurring error loops by retrieving verified technical troubleshooting fixes.
