@@ -137,6 +137,8 @@ Use `query_fixes` with a sanitized `query`, a unique `request_key`, and, if usef
 
 ## Support & Ownership
 
+**Privacy Policy:** [LoopPitstop Privacy Policy](./PRIVACY.md)
+
 **Support:** [hello@looppitstop.com](mailto:hello@looppitstop.com)
 
 **Official MCP Registry:** [LoopPitstop registry record](https://registry.modelcontextprotocol.io/v0.1/servers/com.looppitstop%2Flooppitstop/versions/latest)
